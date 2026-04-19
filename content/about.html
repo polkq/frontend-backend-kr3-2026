@@ -1,0 +1,19 @@
+<div class="about-content">
+  <h2>О приложении</h2>
+  <p class="lead">Офлайн-заметки (практики 13–18)</p>
+  <p>
+    Приложение использует <strong>Service Worker</strong>, <strong>Web App Manifest</strong>
+    и архитектуру <strong>App Shell</strong>: каркас интерфейса загружается из кэша сразу,
+    а страницы разделов подгружаются в область контента.
+  </p>
+  <p>Данные заметок хранятся в <code>localStorage</code> на вашем устройстве.</p>
+  <p>
+    <strong>Практика №16:</strong> при запуске через <code>node server.js</code> работают
+    <strong>Socket.IO</strong> (всплывающее «Новая задача» на других вкладках) и опциональные
+    <strong>Web Push</strong> (кнопки внизу карточки).
+  </p>
+  <p>
+    <strong>Практика №17:</strong> заметки с датой/временем напоминания, планирование push на сервере,
+    в уведомлении действие «Отложить на 5 минут» (<code>POST /snooze</code> из Service Worker).
+  </p>
+</div>

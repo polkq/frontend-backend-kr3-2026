@@ -1,0 +1,18 @@
+<div class="home-content">
+  <h2>Добавить заметку</h2>
+  <form id="note-form">
+    <input id="note-input" type="text" placeholder="Введите текст заметки" required>
+    <button type="submit">Добавить</button>
+  </form>
+
+  <h2 class="section-title">Заметка с напоминанием</h2>
+  <p class="reminder-hint">Укажите время в будущем. Push уйдёт с сервера в заданный момент (нужен запуск <code>npm start</code> и подписка на уведомления).</p>
+  <form id="reminder-form" class="reminder-form">
+    <input id="reminder-text" type="text" placeholder="Текст напоминания" required>
+    <input id="reminder-time" type="datetime-local" required>
+    <button type="submit" class="reminder-submit">Добавить с напоминанием</button>
+  </form>
+
+  <h2 class="section-title">Список заметок</h2>
+  <ul id="notes-list"></ul>
+</div>
